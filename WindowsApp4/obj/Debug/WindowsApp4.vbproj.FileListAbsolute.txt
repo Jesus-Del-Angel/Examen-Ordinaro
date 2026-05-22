@@ -1,0 +1,12 @@
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\obj\Debug\WindowsApp4.vbprojAssemblyReference.cache
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\obj\Debug\WindowsApp4.Form1.resources
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\obj\Debug\WindowsApp4.Resources.resources
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\obj\Debug\WindowsApp4.vbproj.GenerateResource.cache
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\obj\Debug\WindowsApp4.vbproj.CoreCompileInputs.cache
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\bin\Debug\WindowsApp4.exe.config
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\bin\Debug\WindowsApp4.exe
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\bin\Debug\WindowsApp4.pdb
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\bin\Debug\WindowsApp4.xml
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\obj\Debug\WindowsApp4.exe
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\obj\Debug\WindowsApp4.xml
+C:\ROBERTO 24650\WindowsApp4\WindowsApp4\obj\Debug\WindowsApp4.pdb
